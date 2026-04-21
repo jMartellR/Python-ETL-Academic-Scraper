@@ -1,0 +1,7 @@
+[
+  {
+    "instruction": "Describe la vulnerabilidad desconocida",
+    "input": "Título: Articulo 1\nCVE: \nCVSS: None\nVector: \nProductos: \nProtocolos: \nTipo: \nDescripción: 1\nCUADERNOS DE INFORMACIÓN ECONOMICA\n288  |  MAYO/JUNIO\nEl retorno del riesgo geopolítico: efectos económicos  \nde la guerra de Ucrania\nJosé Ramón Díez Guijarro*\nLa invasión de Ucrania por parte del ejército ruso supone un cambio estruc-\ntural en el escenario internacional que alterará todas las dinámicas geopolí-\nticas presentes desde la caída del Muro de Berlín. Un evento de tal magnitud \n(un cisne negro en terminología financiera) tendrá efectos sobre el comporta-\nmiento del ciclo de activida\nExploit disponible: No",
+    "output": "Esta vulnerabilidad afecta a productos no especificados. El tipo de ataque es desconocido y puede ser explotado a través de protocolos no especificados, con un score CVSS de N/A.\n1\nCUADERNOS DE INFORMACIÓN ECONOMICA\n288  |  MAYO/JUNIO\nEl retorno del riesgo geopolítico: efectos económicos  \nde la guerra de Ucrania\nJosé Ramón Díez Guijarro*\nLa invasión de Ucrania por parte del ejército ruso supone un cambio estruc-\ntural en el escenario internacional que alterará todas las dinámicas geopolí-\nticas presentes desde la caída del Muro de Berlín. Un evento de tal magnitud \n(un cisne negro en terminología financiera) tendrá efectos sobre el comporta-\nmiento del ciclo de activida"
+  }
+]
